@@ -11,3 +11,13 @@ __pycache__/
 # OS files
 .DS_Store
 Thumbs.db
+# Dataset files (download separately from Kaggle)
+data/*.csv
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
